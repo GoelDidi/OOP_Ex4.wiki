@@ -9,4 +9,5 @@ Welcome to the OOP_Ex4 wiki!
 
 
 #### performance:
-![ביצועים](https://user-images.githubusercontent.com/88629415/148695097-21b389d1-3402-4db6-9f48-ca74fe9162d4.png)
+![ביצועים](https://user-images.githubusercontent.com/88629415/148695995-81d63945-be0e-46c4-a75b-fc6fa8783a3e.png)
+
