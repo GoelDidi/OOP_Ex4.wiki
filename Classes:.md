@@ -3,7 +3,7 @@
 
 
 ## DiGraph
-###### the class import GraphInterface that represents an interface of a graph.
+ the class import GraphInterface that represents an interface of a graph.
 
 - v_size: Returns the number of vertices in this graph.
 - e_size: Returns the number of edges in this graph.
@@ -17,7 +17,7 @@
 - remove_edge: Remove an specific edge from the graph.
 
 ## GraphAlgo
- #### This is the graphClass that all the algorithms would operate in.
+ This is the graphClass that all the algorithms would operate in.
 
 We create a graph from the previous class, and on that we will run the algorithm.
 - get_graph: returns the graph that we preforms the algorithms on.
